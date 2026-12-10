@@ -12,7 +12,7 @@ SimpleAuto is a small desktop utility that automates mouse clicks without adding
 
 ## Preview
 
-![SimpleAuto interface preview](interface-preview.png)
+![SimpleAuto interface preview](autoscreem.png)
 
 *Interface preview from an earlier build. Version 1.2.0 adds configurable hotkeys, saved profiles, Windows tray support, 3 languages support, and a improved experience.*
 
