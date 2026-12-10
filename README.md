@@ -4,7 +4,7 @@
 
 **A simple, lightweight auto clicker for Windows.**
 
-![Windows](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows&logoColor=white) ![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white) ![MIT License](https://img.shields.io/badge/license-MIT-green.svg) ![Version 1.1.0](https://img.shields.io/badge/version-1.1.0-blue.svg)
+![Windows](https://img.shields.io/badge/platform-Windows-0078D4?logo=windows&logoColor=white) ![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet&logoColor=white) ![MIT License](https://img.shields.io/badge/license-MIT-green.svg) ![Version 1.1.0](https://img.shields.io/badge/version-1.2.0-blue.svg)
 
 SimpleAuto is a small desktop utility that automates mouse clicks without adding a complicated macro or automation suite. Set the interval, choose the click options, select a shortcut, and start or stop whenever you need.
 
@@ -14,7 +14,7 @@ SimpleAuto is a small desktop utility that automates mouse clicks without adding
 
 ![SimpleAuto interface preview](interface-preview.png)
 
-*Interface preview from an earlier build. Version 1.1.0 adds configurable hotkeys, saved profiles, and Windows tray support.*
+*Interface preview from an earlier build. Version 1.2.0 adds configurable hotkeys, saved profiles, Windows tray support, 3 languages support, and a improved experience.*
 
 ## Features
 
