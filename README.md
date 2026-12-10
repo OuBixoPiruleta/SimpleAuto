@@ -1,4 +1,4 @@
-![SimpleAuto banner](assets/banner.png)
+![SimpleAuto banner](banner.png)
 
 # SimpleAuto
 
@@ -12,7 +12,7 @@ SimpleAuto is a small desktop utility that automates mouse clicks without adding
 
 ## Preview
 
-![SimpleAuto interface preview](assets/interface-preview.png)
+![SimpleAuto interface preview](interface-preview.png)
 
 *Interface preview from an earlier build. Version 1.1.0 adds configurable hotkeys, saved profiles, and Windows tray support.*
 
